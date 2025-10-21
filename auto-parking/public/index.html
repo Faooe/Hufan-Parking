@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sistem Parkir IoT - ESP32 RFID</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Smart Parking System</h1>
+    <nav>
+      <a href="#overview">Beranda</a>
+      <a href="#status">Dashboard</a>
+      <a href="#about">Tentang</a>
+    </nav>
+  </header>
+
+  <section id="overview" class="hidden">
+    <h2>Sistem Parkir Otomatis Berbasis IoT</h2>
+    <p>
+      Sistem ini mengintegrasikan <strong>ESP32</strong>, <strong>RFID</strong>, <strong>servo</strong>, 
+      dan <strong>sensor infrared</strong> untuk mendeteksi kendaraan serta mengatur pintu parkir secara otomatis.
+    </p>
+  </section>
+
+  <section id="status" class="hidden">
+    <h2>Area Parkir</h2>
+
+    <div class="parking-area">
+      <div class="row">
+        <div class="slot" id="slot1">
+          <div class="indicator"></div>
+          <p>Slot 1 - Tersedia</p>
+        </div>
+        <div class="slot" id="slot2">
+          <div class="indicator"></div>
+          <p>Slot 2 - Tersedia</p>
+        </div>
+        <div class="slot" id="slot3">
+          <div class="indicator"></div>
+          <p>Slot 3 - Tersedia</p>
+        </div>
+      </div>
+      <div class="row">
+        <div class="slot" id="slot4">
+          <div class="indicator"></div>
+          <p>Slot 4 - Tersedia</p>
+        </div>
+        <div class="slot" id="slot5">
+          <div class="indicator"></div>
+          <p>Slot 5 - Tersedia</p>
+        </div>
+      </div>
+    </div>
+
+    <h2>Dashboard Parkir</h2>
+    <div class="dashboard">
+      <div class="card total">
+        <h3>Total Slot</h3>
+        <p id="totalCount">5</p>
+      </div>
+      <div class="card available">
+        <h3>Tersedia</h3>
+        <p id="availableCount">0</p>
+      </div>
+      <div class="card occupied">
+        <h3>Terisi</h3>
+        <p id="occupiedCount">0</p>
+      </div>
+    </div>
+
+    <h2>Data Kendaraan Parkir</h2>
+    <div class="data-parkir">
+      <table>
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Nama Motor</th>
+            <th>Tanggal</th>
+          </tr>
+        </thead>
+        <tbody id="dataTable">
+          <!-- data dari IoT akan ditampilkan di sini -->
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="about" class="hidden">
+    <h2>Tentang Proyek</h2>
+    <p>
+      Proyek ini dikembangkan oleh Hufan untuk mendemonstrasikan sistem parkir cerdas berbasis Internet of Things. 
+      Tujuannya untuk meningkatkan efisiensi, keamanan, dan otomatisasi area parkir.
+    </p>
+  </section>
+
+  <footer>
+    <p>© 2025 Smart Parking by Hufan</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

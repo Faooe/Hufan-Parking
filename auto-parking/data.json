@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "nama": "Motor 1",
+    "waktu": "15/10/2025, 15.33.09",
+    "status": "kosong"
+  },
+  {
+    "id": 2,
+    "nama": "Motor 2",
+    "waktu": "15/10/2025, 15.33.09",
+    "status": "kosong"
+  },
+  {
+    "id": 2,
+    "nama": "Motor 2",
+    "waktu": "15/10/2025, 15.33.32",
+    "status": "kosong"
+  },
+  {
+    "id": 2,
+    "nama": "Motor 2",
+    "waktu": "15/10/2025, 15.33.39",
+    "status": "kosong"
+  },
+  {
+    "id": 1,
+    "nama": "Motor 1",
+    "waktu": "15/10/2025, 15.33.45",
+    "status": "kosong"
+  },
+  {
+    "id": 2,
+    "nama": "Motor 2",
+    "waktu": "15/10/2025, 15.33.45",
+    "status": "kosong"
+  },
+  {
+    "id": 2,
+    "nama": "Motor 2",
+    "waktu": "15/10/2025, 15.34.15",
+    "status": "kosong"
+  },
+  {
+    "id": 2,
+    "nama": "Motor 2",
+    "waktu": "15/10/2025, 15.34.35",
+    "status": "kosong"
+  }
+]

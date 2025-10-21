@@ -1,0 +1,208 @@
+/* Reset & Font */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Warna utama */
+:root {
+  --primary: #00adb5;
+  --secondary: #222831;
+  --accent: #ff5722;
+  --background: #f7f8fa;
+  --white: #ffffff;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--secondary);
+  scroll-behavior: smooth;
+}
+
+/* Header */
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.95);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  z-index: 100;
+  transition: background 0.3s ease;
+}
+
+header.scrolled {
+  background: var(--primary);
+  color: var(--white);
+}
+
+nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: inherit;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: var(--accent);
+}
+
+/* Section */
+section {
+  max-width: 1100px;
+  margin: 120px auto;
+  padding: 20px;
+  text-align: center;
+}
+
+/* Parking Layout */
+.parking-area {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 25px;
+  margin-bottom: 60px; /* tambahkan jarak bawah agar dashboard turun sedikit */
+}
+
+.row {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.slot {
+  width: 200px;
+  height: 130px;
+  border-radius: 12px;
+  background: var(--white);
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+  padding: 15px;
+  transition: transform 0.3s ease;
+}
+
+.slot:hover {
+  transform: translateY(-5px);
+}
+
+.slot .indicator {
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+  margin: 0 auto 10px auto;
+}
+
+.slot.available .indicator {
+  background-color: #4caf50;
+}
+
+.slot.occupied .indicator {
+  background-color: #f44336;
+}
+
+/* Dashboard */
+.dashboard {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 20px; /* tambahkan sedikit jarak atas */
+  margin-bottom: 40px; /* biar tidak terlalu dekat dengan tabel data */
+  flex-wrap: wrap;
+}
+
+.card {
+  background: var(--white);
+  border-radius: 12px;
+  width: 200px;
+  padding: 20px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card h3 {
+  font-size: 16px;
+  color: var(--secondary);
+  margin-bottom: 10px;
+}
+
+.card p {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.card.available p {
+  color: #4caf50;
+}
+
+.card.occupied p {
+  color: #f44336;
+}
+
+.card.total p {
+  color: var(--primary);
+}
+
+/* Data Parkir */
+.data-parkir {
+  margin-top: 20px;
+  background: var(--white);
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+th, td {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+  text-align: center;
+}
+
+th {
+  background-color: var(--primary);
+  color: var(--white);
+}
+
+tr:hover {
+  background-color: #f1f1f1;
+}
+
+/* Animations */
+.hidden {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.6s ease;
+}
+
+.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 30px;
+  font-size: 14px;
+  color: #777;
+}
+#status h2 {
+  margin-bottom: 30px; /* tambahkan jarak bawah agar tidak menempel dengan slot parkir */
+  font-size: 28px;
+  color: var(--secondary);
+}
